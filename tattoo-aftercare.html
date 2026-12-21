@@ -7,6 +7,7 @@
 <link rel="stylesheet" href="typography.css">
 <link rel="stylesheet" href="blog.css">
 <link rel="stylesheet" href="article.css">
+<script src="article-carousel.js" defer></script>
 </head>
 <body class="article-page">
 <header class="hero article-hero" id="top">
@@ -35,10 +36,14 @@
       <p>Не&nbsp;снимайте повязку раньше времени, которое назвал мастер. Сроки зависят от&nbsp;того, какой именно материал использовался: обычная защитная плёнка и&nbsp;специальная заживляющая повязка требуют разного ухода.</p>
     </div>
   </section>
-  <div class="article-photos fresh">
+  <div class="article-photos fresh" data-carousel="fresh">
     <img src="article-assets/cat.webp" width="237" height="327" alt="Татуировка с портретом кота" loading="lazy">
     <img src="article-assets/octopus.webp" width="566" height="463" alt="Татуировка с осьминогом крупным планом" loading="lazy">
     <img src="article-assets/details.webp" width="202" height="246" alt="Коллаж с деталями татуировок" loading="lazy">
+    <div class="article-carousel-controls" hidden>
+      <button type="button" data-carousel-pause>Пауза</button>
+      <button type="button" data-carousel-next>Дальше <span aria-hidden="true">→</span></button>
+    </div>
   </div>
   <section class="article-row">
     <span class="side-label">после</span>
@@ -86,9 +91,13 @@
       <p>Не&nbsp;торопитесь возвращаться к&nbsp;привычному уходу и&nbsp;ориентируйтесь на&nbsp;рекомендации мастера.</p>
     </div>
   </section>
-  <div class="article-photos healed">
+  <div class="article-photos healed" data-carousel="healed">
     <img src="article-assets/portraits.webp" width="237" height="327" alt="Чёрно-белый коллаж с портретами" loading="lazy">
     <img src="article-assets/healed.webp" width="798" height="653" alt="Коллаж с мини-татуировками на спине и плече" loading="lazy">
+    <div class="article-carousel-controls" hidden>
+      <button type="button" data-carousel-pause>Пауза</button>
+      <button type="button" data-carousel-next>Дальше <span aria-hidden="true">→</span></button>
+    </div>
   </div>
   <div class="back-row"><a class="outline" href="blog.html#care-card">вернуться</a></div>
 </article>
