@@ -1,0 +1,22 @@
+@font-face {
+  font-family: "Inter Tight";
+  src: url("works-assets/InterTight-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+html {
+  font-family: "Inter Tight", Arial, sans-serif;
+  line-height: 1.4;
+  letter-spacing: normal;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+footer :is(a, button):is(:hover, :focus-visible) {
+  color: #ffb9df;
+  text-decoration: none;
+}

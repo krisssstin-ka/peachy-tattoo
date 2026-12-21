@@ -1,0 +1,92 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Микрореализм и примерка тату — peachy.tattoo</title>
+<meta name="description" content="Портреты, природные сюжеты и личные символы. Примерь рисунок на модели в трёх ракурсах.">
+<meta name="theme-color" content="#171516"><link rel="icon" type="image/svg+xml" href="art/star.svg">
+<link rel="stylesheet" href="typography.css">
+<link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="fitting.css"><link rel="stylesheet" href="micro-popular.css">
+<script src="studio.js" defer></script><script src="fitting.js" defer></script>
+</head><body class="micro">
+<main id="top">
+<header class="hero">
+<img src="art/118.webp" class="editorial" fetchpriority="high" alt="Татуировка на спине в боковом свете">
+<nav class="mast" aria-label="Основное меню"><div><a href="works.html">Работы</a><a href="price.html">Прайс</a></div>
+<a class="brand" href="index.html">peachy.tattoo</a>
+<div><a href="#about">Микрореализм</a><a href="blog.html">Блог</a></div></nav>
+<h1 class="micro-title"><span>Маленький размер —</span><span>не значит меньше деталей</span></h1><div class="base"><span>Микрореализм</span><a class="quiet" href="#fitting">Примерить тату <svg viewBox="0 0 100 100" class="mark star" fill="currentColor" aria-hidden="true"><path d="M50 0C55 34 66 46 100 50 66 54 55 66 50 100 45 66 34 54 0 50 34 46 45 34 50 0Z"/></svg></a></div>
+</header>
+<section class="intro" id="about">
+<h2>Что такое<br>микрореализм?</h2>
+<p>Портрет кота размером с монету. Такой маленький, но по взгляду сразу узнаёшь своего.</p>
+<div class="kitten"><img loading="lazy" decoding="async" src="art/micro-intro-portrait.webp" alt="Чёрно-белый портрет девушки с татуировкой собаки на плече" ></div>
+<p>Даже в миниатюре можно передать объём. Для этого оставляем в рисунке самые узнаваемые детали, от блика в глазу до мягкой тени под ухом.</p>
+</section>
+<section class="themes"><div class="section-name"><h2><svg viewBox="0 0 100 100" class="mark moon" fill="currentColor" aria-hidden="true"><path d="M79 3A48 48 0 1 0 96 80 A43 43 0 0 1 79 3ZM65 27 Q66 45 82 46 Q66 47 65 64 Q63 47 49 46 Q63 45 65 27"/></svg> Выбери свой сюжет</h2><img src="ink/036.webp" alt="peachy.tattoo" loading="lazy" decoding="async"></div>
+<div class="motifs">
+<div><h3>Портреты<br>и образы</h3><p>Профиль близкого человека, мордочка питомца или кадр из любимого фильма.</p></div>
+<div><h3>Природные<br>сюжеты</h3><p>Прожилки на крыле бабочки, раскрытый бутон или ракушка с берега моря.</p></div>
+<div><h3>Личные<br>символы</h3><p>Ключ от первого дома, кольцо бабушки или фигурка из старой настольной игры.</p></div>
+</div></section>
+<section id="fitting" aria-labelledby="fitTitle">
+<div class="fit-head"><h2 id="fitTitle"><svg viewBox="0 0 100 100" class="mark star" fill="currentColor" aria-hidden="true"><path d="M50 0C55 34 66 46 100 50 66 54 55 66 50 100 45 66 34 54 0 50 34 46 45 34 50 0Z"/></svg> Примерь тату</h2><p>Выбери место на теле и эскиз.</p></div>
+<div class="fit-grid">
+<div class="camera">
+<canvas id="view" role="img" aria-label="Модель в спортивном топе и шортах" width="900" height="1000"></canvas>
+<div class="hotspots"></div>
+<button class="wider" hidden>Во весь рост</button>
+<div class="angles" role="group" aria-label="Ракурс модели"><button data-view="front" aria-pressed="true">Спереди</button><button data-view="side" aria-pressed="false">Сбоку</button><button data-view="back" aria-pressed="false">Сзади</button></div>
+<button class="replay" aria-label="Показать без татуировки" hidden><svg viewBox="0 0 100 100" class="mark flare" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="4" d="M50 6Q54 47 94 50Q54 53 50 94Q46 53 6 50Q46 47 50 6Z"/></svg> Без тату</button>
+</div>
+<div class="fit-menu">
+<div class="body-areas" role="group" aria-label="Расположение татуировки">
+<button data-part="0" aria-pressed="false">Ключицы</button><button data-part="1" aria-pressed="false">Плечо</button><button data-part="2" aria-pressed="false">Предплечье</button><button data-part="3" aria-pressed="false">Спина</button><button data-part="4" aria-pressed="false">Голень</button><button data-part="5" aria-pressed="false">Щиколотка</button>
+</div>
+<div class="ink-set" role="group" aria-label="Эскиз">
+<div class="ink-heading"><h3>Эскиз</h3><span aria-live="polite" id="inkName">Лилия</span></div>
+<div class="inks"><button data-ink="029" aria-label="Лилия" aria-pressed="true" title="Лилия"><img src="ink/029.webp" alt=""></button><button data-ink="087" aria-label="Змея в цветах" aria-pressed="false" title="Змея в цветах"><img src="ink/087.webp" alt=""></button><button data-ink="107" aria-label="Луна и солнце" aria-pressed="false" title="Луна и солнце"><img src="ink/107.webp" alt=""></button><button data-ink="049" aria-label="Звёзды" aria-pressed="false" title="Звёзды"><img src="ink/049.webp" alt=""></button><button data-ink="050" aria-label="Мак" aria-pressed="false" title="Мак"><img src="ink/050.webp" alt=""></button><button data-ink="113" aria-label="Падающая звезда" aria-pressed="false" title="Падающая звезда"><img src="ink/113.webp" alt=""></button><button data-ink="078" aria-label="Жар-птица" aria-pressed="false" title="Жар-птица"><img src="ink/078.webp" alt=""></button><button data-ink="063" aria-label="Мама" aria-pressed="false" title="Мама"><img src="ink/063.webp" alt=""></button><button data-ink="085" aria-label="Звёздная дорожка" aria-pressed="false" title="Звёздная дорожка"><img src="ink/085.webp" alt=""></button><button data-ink="072" aria-label="Дракон-оригами" aria-pressed="false" title="Дракон-оригами"><img src="ink/072.webp" alt=""></button><button data-ink="028" aria-label="Kefi" aria-pressed="false" title="Kefi"><img src="ink/028.webp" alt=""></button><button data-ink="084" aria-label="peachy.tattoo" aria-pressed="false" title="peachy.tattoo"><img src="ink/084.webp" alt=""></button><button data-ink="101" aria-label="With love, always" aria-pressed="false" title="With love, always"><img src="ink/101.webp" alt=""></button><button data-ink="071" aria-label="Soft storm" aria-pressed="false" title="Soft storm"><img src="ink/071.webp" alt=""></button><button data-ink="061" aria-label="Momento vivere" aria-pressed="false" title="Momento vivere"><img src="ink/061.webp" alt=""></button></div>
+</div>
+<div class="fit-settings">
+<label>Размер <input type="range" id="inkSize" min="45" max="125" value="95" aria-label="Размер рисунка"></label>
+<label>Наклон <input type="range" id="inkAngle" min="-90" max="90" value="0" aria-label="Повернуть рисунок"></label>
+</div>
+<div class="fit-note"><span id="fitHint" aria-live="polite">Нажми на точку на модели или выбери место в меню.</span><button id="fitReset" class="text-link">Сбросить</button></div>
+</div></div></section>
+<section class="difference"><div class="section-name"><h2><svg viewBox="0 0 100 100" class="mark flower" fill="currentColor" aria-hidden="true"><ellipse rx="14.8" ry="21" cx="50" cy="23" transform="rotate(0 50 50)"/><ellipse rx="14.8" ry="21" cx="50" cy="23" transform="rotate(60 50 50)"/><ellipse rx="14.8" ry="21" cx="50" cy="23" transform="rotate(120 50 50)"/><ellipse rx="14.8" ry="21" cx="50" cy="23" transform="rotate(180 50 50)"/><ellipse rx="14.8" ry="21" cx="50" cy="23" transform="rotate(240 50 50)"/><ellipse rx="14.8" ry="21" cx="50" cy="23" transform="rotate(300 50 50)"/><circle cx="50" cy="50" r="14"/></svg> В чём разница?</h2><img src="ink/036.webp" alt="peachy.tattoo" loading="lazy" decoding="async"></div><div class="diptych"><div class="half"><img loading="lazy" decoding="async" src="art/081.webp" alt="" ><h3>Минимализм и fine line</h3><p>Узнаваемый силуэт в нескольких тонких линиях.</p></div><div class="half"><img loading="lazy" decoding="async" src="art/080.webp" alt="" ><h3>Микрореализм</h3><p>Мягкие переходы от света к тени придают рисунку объём.</p></div></div></section>
+<section class="gallery" id="gallery">
+<div class="section-name"><h2><svg viewBox="0 0 100 100" class="mark flare" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="4" d="M50 6Q54 47 94 50Q54 53 50 94Q46 53 6 50Q46 47 50 6Z"/></svg> Рассмотри поближе</h2><span>Работы студии</span><img src="ink/036.webp" alt="peachy.tattoo" loading="lazy" decoding="async"></div>
+<div class="works">
+<button class="g0" data-enlarge="092" aria-label="Увеличить — Миниатюрный портрет на плече"><img loading="lazy" decoding="async" src="art/092.webp" alt="Миниатюрный портрет на плече" ></button><button class="g1" data-enlarge="102" aria-label="Увеличить — Скат с длинным хвостом"><img loading="lazy" decoding="async" src="art/102.webp" alt="Скат с длинным хвостом" ></button><button class="g2" data-enlarge="098" aria-label="Увеличить — Бабочка в рамке"><img loading="lazy" decoding="async" src="art/098.webp" alt="Бабочка в рамке" ></button><button class="g3" data-enlarge="039" aria-label="Увеличить — Колибри и красные цветы"><img loading="lazy" decoding="async" src="art/039.webp" alt="Колибри и красные цветы" ></button><button class="g4" data-enlarge="065" aria-label="Увеличить — Раковина морского гребешка"><img loading="lazy" decoding="async" src="art/065.webp" alt="Раковина морского гребешка" ></button><button class="g5" data-enlarge="001" aria-label="Увеличить — Две акулы"><img loading="lazy" decoding="async" src="art/001.webp" alt="Две акулы" ></button><button class="g6" data-enlarge="002" aria-label="Увеличить — Осьминог на кисти"><img loading="lazy" decoding="async" src="art/002.webp" alt="Осьминог на кисти" ></button>
+<p>Чуть заметная тень под крылом. Тонкий штрих вдоль плавника.</p>
+<p>Иногда одной детали хватает, чтобы вспомнить целое лето.</p>
+</div>
+</section>
+<dialog class="lightbox" id="photo"><button class="dismiss" autofocus aria-label="Закрыть"></button><img alt=""><p></p></dialog>
+<section class="micro-popular" aria-labelledby="micro-popular-title">
+  <div class="micro-popular-top">
+    <h2 id="micro-popular-title">Почему они<br>популярны в&nbsp;мире</h2>
+    <ul>
+      <li>Большую роль сыграли социальные сети. Instagram и&nbsp;Pinterest сделали работы мастеров из&nbsp;разных стран доступными для&nbsp;всех: можно было увидеть крошечную татуировку на&nbsp;руке человека из&nbsp;Сеула, найти автора из&nbsp;Лос-Анджелеса и&nbsp;вдохновиться работой мастера из&nbsp;Европы.</li>
+      <li>Особенно заметным стало влияние южнокорейской сцены, где получили развитие деликатные миниатюрные изображения. Постепенно микрореализм вышел за&nbsp;пределы локальных сообществ и&nbsp;стал одним из&nbsp;узнаваемых направлений современной тату-культуры.</li>
+    </ul>
+  </div>
+  <img src="art/micro-popular-doberman.webp" width="1060" height="368" alt="Микрореалистичная татуировка добермана на шее" loading="lazy" decoding="async">
+  <p class="micro-popular-close">Но&nbsp;дело не&nbsp;только в&nbsp;красивых фотографиях. Многим нравится сама идея: не&nbsp;обязательно выбирать масштабную работу, чтобы получить изображение с&nbsp;характером и&nbsp;множеством деталей. Небольшая татуировка может быть заметной, а&nbsp;может остаться почти личной — всё зависит от&nbsp;сюжета и&nbsp;места.</p>
+  <span class="micro-popular-stars" aria-hidden="true"><span>✦</span><span><small>✦</small>✦</span></span>
+</section>
+</main>
+<footer id="contacts">
+<div class="contacts"><a href="tel:+79535556562">+7 (953) 555-65-62</a>
+<nav aria-label="Внизу страницы"><a href="index.html">Главная</a><a href="works.html">Работы</a><a href="price.html">Прайс</a><a href="micro.html">Микрореализм</a><a href="blog.html">Блог</a></nav>
+<span>Нижний Новгород</span><a href="https://yandex.ru/maps/?text=Нижний+Новгород+Малая+Покровская+4" target="_blank" rel="noopener">ул. Малая Покровская, 4, оф. 18</a></div>
+<a class="foot-brand" href="#top" aria-label="В начало страницы"><img loading="lazy" src="art/wordmark.svg" alt="peachy.tattoo"></a>
+<div class="terms"><button data-dialog="privacy">Конфиденциальность</button><button data-dialog="use">Условия использования</button></div>
+</footer>
+<dialog id="blog"><article><button class="dismiss" aria-label="Закрыть" autofocus></button>
+<small>Блог / peachy.tattoo</small><h2>Один мотив, разный масштаб</h2>
+<img loading="lazy" decoding="async" src="art/039.webp" alt="Колибри на руке" >
+<p>Хочется тату с колибри. Что в ней важнее всего? Кому-то хватит одного изогнутого штриха, чтобы узнать силуэт крыла. Другому захочется рассмотреть каждое перо.</p>
+<p>Попробуй распечатать фотографию в том размере, который представляешь на коже. Приложи к руке и посмотри в зеркало. Если перья сливаются в пятно, можно увеличить птицу или оставить только линию взмаха.</p>
+<a class="text-link" href="micro.html#fitting">Примерить эскиз</a></article></dialog>
+<dialog id="privacy"><article><button class="dismiss" aria-label="Закрыть" autofocus></button><h2>Конфиденциальность</h2><p>Примерка работает в браузере. Она использует готовые фотографии модели, не запрашивает доступ к камере и не отправляет твой выбор в студию.</p><p>Связаться с нами можно по телефону <a href="tel:+79535556562">+7 (953) 555-65-62</a>.</p></article></dialog>
+<dialog id="use"><article><button class="dismiss" aria-label="Закрыть" autofocus></button><h2>Условия использования</h2><p>Примерка помогает выбрать эскиз и место. Пропорции на твоём теле могут отличаться. Размер, детали и итоговую стоимость работы согласуем перед сеансом.</p><p>Для использования фотографий и эскизов за пределами сайта свяжись со студией.</p></article></dialog>
+</body></html>
